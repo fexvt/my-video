@@ -11,11 +11,11 @@ Not included here:
 - The reference frames and contact sheets (`references/frames`, `references/sheets`). This repo is public and the skill
   says never to publish them. To use them, clone the upstream repo and copy `references/frames` and
   `references/sheets` into this folder locally, without committing them.
-- The Kenney CC0 models. Download Kenney's **Nature Kit** and **Fantasy Town Kit** from kenney.nl and put these GLB files in
-  `public/bridge/kenney/`: tree_oak, tree_default, tree_detailed, tree_fat, tree_cone, tree-high-round, tree,
-  plant_bushLarge, plant_bushDetailed, plant_bush, hedge, flower_redA, flower_yellowA, flower_purpleA, grass_large,
-  grass, lily_large, lantern, cart, stall-red, stall-green, stall-bench, banner-red, banner-green, windmill, canoe.
-  The scene renders without them, but with no trees, bushes, stalls or other props.
+
+Kenney CC0 models (included): the 26 GLB files the template loads are in `public/bridge/kenney/`, taken from Kenney's
+**Nature Kit** and **Fantasy Town Kit 2.0** (kenney.nl), with their license files. The Fantasy Town models read their
+colours from `public/bridge/kenney/Textures/colormap.png`, so keep that file next to them. For more props, copy other
+GLBs from those kits into the same folder and add their names to the `KENNEY` list in `world.ts`.
 
 Changes from upstream:
 - `postprocessing` 6.39.6 instead of 6.37, which does not support three 0.187.
